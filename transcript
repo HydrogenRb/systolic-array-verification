@@ -1,0 +1,220 @@
+//  Questa Sim-64
+//  Version 2021.4 linux_x86_64 Oct 13 2021
+//
+//  Copyright 1991-2021 Mentor Graphics Corporation
+//  All Rights Reserved.
+//
+//  QuestaSim and its associated documentation contain trade
+//  secrets and commercial or financial information that are the property of
+//  Mentor Graphics Corporation and are privileged, confidential,
+//  and exempt from disclosure under the Freedom of Information Act,
+//  5 U.S.C. Section 552. Furthermore, this information
+//  is prohibited from disclosure under the Trade Secrets Act,
+//  18 U.S.C. Section 1905.
+//
+vsim -suppress 3009 -debugDB -classdebug -assertdebug work.tb_systolic "+UVM_TESTNAME=test" "+UVM_VERBOSITY=UVM_MEDIUM" "+UVM_SEQUENCE_TRACE" 
+Start time: 05:54:10 on Nov 17,2025
+# Loading /tmp/337ta03@ececomp3.ecn.purdue.edu_dpi_1670251/linux_x86_64_gcc-7.4.0/export_tramp.so
+** Note: (vsim-8009) Loading existing optimized design _opt
+** Note: (vsim-8785) UVM-aware debugging capabilities will be disabled since no compiled "questa_uvm_pkg" can be found.
+This also means that later if you turn on UVM-aware debugging your debug simulations may have
+different random seeds from your non-debug simulations.
+Loading sv_std.std
+Loading work.sys_arr_pkg(fast)
+Loading work.uvm_pkg(fast)
+Loading work.tb_systolic_sv_unit(fast)
+Loading work.tb_systolic(fast)
+Loading work.sub_sys_if(fast__2)
+Loading work.sub_sys(fast)
+Loading work.sub_sys_if(fast)
+Compiling /tmp/337ta03@ececomp3.ecn.purdue.edu_dpi_1670251/linux_x86_64_gcc-7.4.0/exportwrapper.c
+# Loading /tmp/337ta03@ececomp3.ecn.purdue.edu_dpi_1670251/linux_x86_64_gcc-7.4.0/vsim_auto_compile.so
+** Note: (vsim-8716) Reusing existing debug database vsim.dbg.
+add wave -position insertpoint sim:/tb_systolic/sub_sys_if/*
+run -all
+UVM_INFO /package/eda/mg/questa2021.4/questasim/verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_INFO /package/eda/mg/questa2021.4/questasim/verilog_src/uvm-1.2/src/base/uvm_root.svh(453) @ 0: reporter [NO_DPI_TSTNAME] UVM_NO_DPI defined--getting UVM_TESTNAME directly, without DPI
+UVM_INFO @ 0: reporter [RNTST] Running test test...
+UVM_INFO /package/eda/mg/questa2021.4/questasim/verilog_src/uvm-1.2/src/base/uvm_traversal.svh(279) @ 0: reporter [UVM/COMP/NAMECHECK] This implementation of the component name checks requires DPI to be enabled
+                   0 Starting sequence run_phase
+UVM_INFO UVM_component/driver.svh(39) @ 10000: uvm_test_top.env.agt.drv [DRV] waiting for next item...
+UVM_INFO UVM_component/driver.svh(39) @ 30000: uvm_test_top.env.agt.drv [DRV] waiting for next item...
+UVM_INFO UVM_component/sequence.svh(27) @ 30000: uvm_test_top.env.agt.sqr@@seq [SEQ] sent transaction[0]: 
+UVM_INFO UVM_component/driver.svh(39) @ 50000: uvm_test_top.env.agt.drv [DRV] waiting for next item...
+UVM_INFO UVM_component/sequence.svh(27) @ 50000: uvm_test_top.env.agt.sqr@@seq [SEQ] sent transaction[1]: 
+UVM_INFO UVM_component/driver.svh(39) @ 70000: uvm_test_top.env.agt.drv [DRV] waiting for next item...
+UVM_INFO UVM_component/sequence.svh(27) @ 70000: uvm_test_top.env.agt.sqr@@seq [SEQ] sent transaction[2]: 
+UVM_INFO UVM_component/driver.svh(39) @ 90000: uvm_test_top.env.agt.drv [DRV] waiting for next item...
+UVM_INFO UVM_component/sequence.svh(27) @ 90000: uvm_test_top.env.agt.sqr@@seq [SEQ] sent transaction[3]: 
+UVM_INFO UVM_component/scoreboard.svh(80) @ 91000: uvm_test_top.env.score [SCOREBOARD_REQ] Got req ID=0, queue size=1
+UVM_INFO UVM_component/driver.svh(39) @ 110000: uvm_test_top.env.agt.drv [DRV] waiting for next item...
+UVM_INFO UVM_component/sequence.svh(27) @ 110000: uvm_test_top.env.agt.sqr@@seq [SEQ] sent transaction[4]: 
+UVM_INFO UVM_component/driver.svh(39) @ 130000: uvm_test_top.env.agt.drv [DRV] waiting for next item...
+UVM_INFO UVM_component/sequence.svh(27) @ 130000: uvm_test_top.env.agt.sqr@@seq [SEQ] sent transaction[5]: 
+UVM_INFO UVM_component/driver.svh(39) @ 150000: uvm_test_top.env.agt.drv [DRV] waiting for next item...
+UVM_INFO UVM_component/sequence.svh(27) @ 150000: uvm_test_top.env.agt.sqr@@seq [SEQ] sent transaction[6]: 
+UVM_INFO UVM_component/driver.svh(39) @ 170000: uvm_test_top.env.agt.drv [DRV] waiting for next item...
+UVM_INFO UVM_component/sequence.svh(27) @ 170000: uvm_test_top.env.agt.sqr@@seq [SEQ] sent transaction[7]: 
+UVM_INFO UVM_component/scoreboard.svh(80) @ 171000: uvm_test_top.env.score [SCOREBOARD_REQ] Got req ID=1, queue size=2
+UVM_INFO UVM_component/driver.svh(39) @ 190000: uvm_test_top.env.agt.drv [DRV] waiting for next item...
+UVM_INFO UVM_component/sequence.svh(27) @ 190000: uvm_test_top.env.agt.sqr@@seq [SEQ] sent transaction[8]: 
+UVM_INFO UVM_component/driver.svh(39) @ 210000: uvm_test_top.env.agt.drv [DRV] waiting for next item...
+UVM_INFO UVM_component/sequence.svh(27) @ 210000: uvm_test_top.env.agt.sqr@@seq [SEQ] sent transaction[9]: 
+UVM_INFO UVM_component/driver.svh(39) @ 230000: uvm_test_top.env.agt.drv [DRV] waiting for next item...
+UVM_INFO UVM_component/sequence.svh(27) @ 230000: uvm_test_top.env.agt.sqr@@seq [SEQ] sent transaction[10]: 
+UVM_INFO UVM_component/driver.svh(39) @ 250000: uvm_test_top.env.agt.drv [DRV] waiting for next item...
+UVM_INFO UVM_component/sequence.svh(27) @ 250000: uvm_test_top.env.agt.sqr@@seq [SEQ] sent transaction[11]: 
+UVM_INFO UVM_component/scoreboard.svh(80) @ 251000: uvm_test_top.env.score [SCOREBOARD_REQ] Got req ID=2, queue size=3
+UVM_INFO UVM_component/driver.svh(39) @ 270000: uvm_test_top.env.agt.drv [DRV] waiting for next item...
+UVM_INFO UVM_component/sequence.svh(27) @ 270000: uvm_test_top.env.agt.sqr@@seq [SEQ] sent transaction[12]: 
+UVM_INFO UVM_component/driver.svh(39) @ 290000: uvm_test_top.env.agt.drv [DRV] waiting for next item...
+UVM_INFO UVM_component/sequence.svh(27) @ 290000: uvm_test_top.env.agt.sqr@@seq [SEQ] sent transaction[13]: 
+UVM_INFO UVM_component/driver.svh(39) @ 310000: uvm_test_top.env.agt.drv [DRV] waiting for next item...
+UVM_INFO UVM_component/sequence.svh(27) @ 310000: uvm_test_top.env.agt.sqr@@seq [SEQ] sent transaction[14]: 
+UVM_INFO UVM_component/driver.svh(39) @ 330000: uvm_test_top.env.agt.drv [DRV] waiting for next item...
+UVM_INFO UVM_component/sequence.svh(27) @ 330000: uvm_test_top.env.agt.sqr@@seq [SEQ] sent transaction[15]: 
+UVM_INFO UVM_component/scoreboard.svh(80) @ 331000: uvm_test_top.env.score [SCOREBOARD_REQ] Got req ID=3, queue size=4
+UVM_INFO UVM_component/driver.svh(39) @ 350000: uvm_test_top.env.agt.drv [DRV] waiting for next item...
+UVM_INFO UVM_component/sequence.svh(27) @ 350000: uvm_test_top.env.agt.sqr@@seq [SEQ] sent transaction[16]: 
+UVM_INFO UVM_component/driver.svh(39) @ 370000: uvm_test_top.env.agt.drv [DRV] waiting for next item...
+UVM_INFO UVM_component/scoreboard.svh(93) @ 370000: uvm_test_top.env.score [SCOREBOARD_REQ] Checking req against req ID=0
+UVM_INFO UVM_component/scoreboard.svh(94) @ 370000: uvm_test_top.env.score [SCOREBOARD_RSP] Checking rsp against req ID=0
+UVM_INFO UVM_component/scoreboard.svh(33) @ 370000: uvm_test_top.env.score [MATRIX_DISPLAY] The matrix is
+UVM_INFO UVM_component/scoreboard.svh(34) @ 370000: uvm_test_top.env.score [MAT_A] Matrix A:
+UVM_INFO UVM_component/scoreboard.svh(40) @ 370000: uvm_test_top.env.score [MAT_A] 6f f a5 7a 
+UVM_INFO UVM_component/scoreboard.svh(40) @ 370000: uvm_test_top.env.score [MAT_A] cf d9 13 7d 
+UVM_INFO UVM_component/scoreboard.svh(40) @ 370000: uvm_test_top.env.score [MAT_A] ac f7 27 cd 
+UVM_INFO UVM_component/scoreboard.svh(40) @ 370000: uvm_test_top.env.score [MAT_A] cb ce 32 99 
+UVM_INFO UVM_component/scoreboard.svh(42) @ 370000: uvm_test_top.env.score [MAT_B] Matrix B:
+UVM_INFO UVM_component/scoreboard.svh(48) @ 370000: uvm_test_top.env.score [MAT_B] 23 7c 21 4 
+UVM_INFO UVM_component/scoreboard.svh(48) @ 370000: uvm_test_top.env.score [MAT_B] e0 8a f0 a1 
+UVM_INFO UVM_component/scoreboard.svh(48) @ 370000: uvm_test_top.env.score [MAT_B] bf ff 53 76 
+UVM_INFO UVM_component/scoreboard.svh(48) @ 370000: uvm_test_top.env.score [MAT_B] ed b0 57 35 
+UVM_INFO UVM_component/scoreboard.svh(50) @ 370000: uvm_test_top.env.score [MAT_C] Matrix C = A * B:
+UVM_INFO UVM_component/scoreboard.svh(56) @ 370000: uvm_test_top.env.score [MAT_C] 1b5a 915 1954 eb7b 
+UVM_INFO UVM_component/scoreboard.svh(56) @ 370000: uvm_test_top.env.score [MAT_C] f013 d31b 2cc3 3058 
+UVM_INFO UVM_component/scoreboard.svh(56) @ 370000: uvm_test_top.env.score [MAT_C] ef86 eb3f f10c 972 
+UVM_INFO UVM_component/scoreboard.svh(56) @ 370000: uvm_test_top.env.score [MAT_C] f9f4 1d5e e980 1373 
+UVM_INFO UVM_component/scoreboard.svh(96) @ 370000: uvm_test_top.env.score [MAT_REAL_C] Matrix C = A * B from systoli array:
+UVM_INFO UVM_component/scoreboard.svh(102) @ 370000: uvm_test_top.env.score [MAT_C] 9 0 0 0 
+UVM_INFO UVM_component/scoreboard.svh(102) @ 370000: uvm_test_top.env.score [MAT_C] a 0 0 0 
+UVM_INFO UVM_component/scoreboard.svh(102) @ 370000: uvm_test_top.env.score [MAT_C] b 0 0 0 
+UVM_INFO UVM_component/scoreboard.svh(102) @ 370000: uvm_test_top.env.score [MAT_C] c 0 0 0 
+UVM_ERROR UVM_component/scoreboard.svh(107) @ 370000: uvm_test_top.env.score [SCOREBOARD_MISMATCH] C mismatch at (i=0, j=0)
+UVM_ERROR UVM_component/scoreboard.svh(107) @ 370000: uvm_test_top.env.score [SCOREBOARD_MISMATCH] C mismatch at (i=0, j=1)
+UVM_ERROR UVM_component/scoreboard.svh(107) @ 370000: uvm_test_top.env.score [SCOREBOARD_MISMATCH] C mismatch at (i=0, j=2)
+UVM_ERROR UVM_component/scoreboard.svh(107) @ 370000: uvm_test_top.env.score [SCOREBOARD_MISMATCH] C mismatch at (i=0, j=3)
+UVM_ERROR UVM_component/scoreboard.svh(107) @ 370000: uvm_test_top.env.score [SCOREBOARD_MISMATCH] C mismatch at (i=1, j=0)
+UVM_ERROR UVM_component/scoreboard.svh(107) @ 370000: uvm_test_top.env.score [SCOREBOARD_MISMATCH] C mismatch at (i=1, j=1)
+UVM_ERROR UVM_component/scoreboard.svh(107) @ 370000: uvm_test_top.env.score [SCOREBOARD_MISMATCH] C mismatch at (i=1, j=2)
+UVM_ERROR UVM_component/scoreboard.svh(107) @ 370000: uvm_test_top.env.score [SCOREBOARD_MISMATCH] C mismatch at (i=1, j=3)
+UVM_ERROR UVM_component/scoreboard.svh(107) @ 370000: uvm_test_top.env.score [SCOREBOARD_MISMATCH] C mismatch at (i=2, j=0)
+UVM_ERROR UVM_component/scoreboard.svh(107) @ 370000: uvm_test_top.env.score [SCOREBOARD_MISMATCH] C mismatch at (i=2, j=1)
+UVM_ERROR UVM_component/scoreboard.svh(107) @ 370000: uvm_test_top.env.score [SCOREBOARD_MISMATCH] C mismatch at (i=2, j=2)
+UVM_ERROR UVM_component/scoreboard.svh(107) @ 370000: uvm_test_top.env.score [SCOREBOARD_MISMATCH] C mismatch at (i=2, j=3)
+UVM_ERROR UVM_component/scoreboard.svh(107) @ 370000: uvm_test_top.env.score [SCOREBOARD_MISMATCH] C mismatch at (i=3, j=0)
+UVM_ERROR UVM_component/scoreboard.svh(107) @ 370000: uvm_test_top.env.score [SCOREBOARD_MISMATCH] C mismatch at (i=3, j=1)
+UVM_ERROR UVM_component/scoreboard.svh(107) @ 370000: uvm_test_top.env.score [SCOREBOARD_MISMATCH] C mismatch at (i=3, j=2)
+UVM_ERROR UVM_component/scoreboard.svh(107) @ 370000: uvm_test_top.env.score [SCOREBOARD_MISMATCH] C mismatch at (i=3, j=3)
+UVM_INFO UVM_component/sequence.svh(27) @ 370000: uvm_test_top.env.agt.sqr@@seq [SEQ] sent transaction[17]: 
+UVM_INFO UVM_component/driver.svh(39) @ 390000: uvm_test_top.env.agt.drv [DRV] waiting for next item...
+UVM_INFO UVM_component/sequence.svh(27) @ 390000: uvm_test_top.env.agt.sqr@@seq [SEQ] sent transaction[18]: 
+UVM_INFO UVM_component/driver.svh(39) @ 410000: uvm_test_top.env.agt.drv [DRV] waiting for next item...
+UVM_INFO UVM_component/sequence.svh(27) @ 410000: uvm_test_top.env.agt.sqr@@seq [SEQ] sent transaction[19]: 
+UVM_INFO UVM_component/sequence.svh(29) @ 410000: uvm_test_top.env.agt.sqr@@seq [SEQ] my_sub_sys_seq finished
+UVM_INFO UVM_component/scoreboard.svh(80) @ 411000: uvm_test_top.env.score [SCOREBOARD_REQ] Got req ID=4, queue size=4
+UVM_INFO UVM_component/scoreboard.svh(93) @ 470000: uvm_test_top.env.score [SCOREBOARD_REQ] Checking req against req ID=1
+UVM_INFO UVM_component/scoreboard.svh(94) @ 470000: uvm_test_top.env.score [SCOREBOARD_RSP] Checking rsp against req ID=1
+UVM_INFO UVM_component/scoreboard.svh(33) @ 470000: uvm_test_top.env.score [MATRIX_DISPLAY] The matrix is
+UVM_INFO UVM_component/scoreboard.svh(34) @ 470000: uvm_test_top.env.score [MAT_A] Matrix A:
+UVM_INFO UVM_component/scoreboard.svh(40) @ 470000: uvm_test_top.env.score [MAT_A] ba e6 f4 16 
+UVM_INFO UVM_component/scoreboard.svh(40) @ 470000: uvm_test_top.env.score [MAT_A] 35 31 10 71 
+UVM_INFO UVM_component/scoreboard.svh(40) @ 470000: uvm_test_top.env.score [MAT_A] 10 75 5c 20 
+UVM_INFO UVM_component/scoreboard.svh(40) @ 470000: uvm_test_top.env.score [MAT_A] fe a3 12 6c 
+UVM_INFO UVM_component/scoreboard.svh(42) @ 470000: uvm_test_top.env.score [MAT_B] Matrix B:
+UVM_INFO UVM_component/scoreboard.svh(48) @ 470000: uvm_test_top.env.score [MAT_B] 2b 87 b0 56 
+UVM_INFO UVM_component/scoreboard.svh(48) @ 470000: uvm_test_top.env.score [MAT_B] 75 b7 c1 db 
+UVM_INFO UVM_component/scoreboard.svh(48) @ 470000: uvm_test_top.env.score [MAT_B] 4 ee 62 66 
+UVM_INFO UVM_component/scoreboard.svh(48) @ 470000: uvm_test_top.env.score [MAT_B] 7e cb 2e 5d 
+UVM_INFO UVM_component/scoreboard.svh(50) @ 470000: uvm_test_top.env.score [MAT_C] Matrix C = A * B:
+UVM_INFO UVM_component/scoreboard.svh(56) @ 470000: uvm_test_top.env.score [MAT_C] f300 24ca 1ba2 ef74 
+UVM_INFO UVM_component/scoreboard.svh(56) @ 470000: uvm_test_top.env.score [MAT_C] 572a c075 fdcf 3a26 
+UVM_INFO UVM_component/scoreboard.svh(56) @ 470000: uvm_test_top.env.score [MAT_C] 4959 c9fb 72d 24bf 
+UVM_INFO UVM_component/scoreboard.svh(56) @ 470000: uvm_test_top.env.score [MAT_C] a99 3d7 31cf 3b2d 
+UVM_INFO UVM_component/scoreboard.svh(96) @ 470000: uvm_test_top.env.score [MAT_REAL_C] Matrix C = A * B from systoli array:
+UVM_INFO UVM_component/scoreboard.svh(102) @ 470000: uvm_test_top.env.score [MAT_C] e 0 0 0 
+UVM_INFO UVM_component/scoreboard.svh(102) @ 470000: uvm_test_top.env.score [MAT_C] f 0 0 0 
+UVM_INFO UVM_component/scoreboard.svh(102) @ 470000: uvm_test_top.env.score [MAT_C] 10 0 0 0 
+UVM_INFO UVM_component/scoreboard.svh(102) @ 470000: uvm_test_top.env.score [MAT_C] 11 0 0 0 
+UVM_ERROR UVM_component/scoreboard.svh(107) @ 470000: uvm_test_top.env.score [SCOREBOARD_MISMATCH] C mismatch at (i=0, j=0)
+UVM_ERROR UVM_component/scoreboard.svh(107) @ 470000: uvm_test_top.env.score [SCOREBOARD_MISMATCH] C mismatch at (i=0, j=1)
+UVM_ERROR UVM_component/scoreboard.svh(107) @ 470000: uvm_test_top.env.score [SCOREBOARD_MISMATCH] C mismatch at (i=0, j=2)
+UVM_ERROR UVM_component/scoreboard.svh(107) @ 470000: uvm_test_top.env.score [SCOREBOARD_MISMATCH] C mismatch at (i=0, j=3)
+UVM_ERROR UVM_component/scoreboard.svh(107) @ 470000: uvm_test_top.env.score [SCOREBOARD_MISMATCH] C mismatch at (i=1, j=0)
+UVM_ERROR UVM_component/scoreboard.svh(107) @ 470000: uvm_test_top.env.score [SCOREBOARD_MISMATCH] C mismatch at (i=1, j=1)
+UVM_ERROR UVM_component/scoreboard.svh(107) @ 470000: uvm_test_top.env.score [SCOREBOARD_MISMATCH] C mismatch at (i=1, j=2)
+UVM_ERROR UVM_component/scoreboard.svh(107) @ 470000: uvm_test_top.env.score [SCOREBOARD_MISMATCH] C mismatch at (i=1, j=3)
+UVM_ERROR UVM_component/scoreboard.svh(107) @ 470000: uvm_test_top.env.score [SCOREBOARD_MISMATCH] C mismatch at (i=2, j=0)
+UVM_ERROR UVM_component/scoreboard.svh(107) @ 470000: uvm_test_top.env.score [SCOREBOARD_MISMATCH] C mismatch at (i=2, j=1)
+UVM_ERROR UVM_component/scoreboard.svh(107) @ 470000: uvm_test_top.env.score [SCOREBOARD_MISMATCH] C mismatch at (i=2, j=2)
+UVM_ERROR UVM_component/scoreboard.svh(107) @ 470000: uvm_test_top.env.score [SCOREBOARD_MISMATCH] C mismatch at (i=2, j=3)
+UVM_ERROR UVM_component/scoreboard.svh(107) @ 470000: uvm_test_top.env.score [SCOREBOARD_MISMATCH] C mismatch at (i=3, j=0)
+UVM_ERROR UVM_component/scoreboard.svh(107) @ 470000: uvm_test_top.env.score [SCOREBOARD_MISMATCH] C mismatch at (i=3, j=1)
+UVM_ERROR UVM_component/scoreboard.svh(107) @ 470000: uvm_test_top.env.score [SCOREBOARD_MISMATCH] C mismatch at (i=3, j=2)
+UVM_ERROR UVM_component/scoreboard.svh(107) @ 470000: uvm_test_top.env.score [SCOREBOARD_MISMATCH] C mismatch at (i=3, j=3)
+UVM_INFO UVM_component/scoreboard.svh(80) @ 491000: uvm_test_top.env.score [SCOREBOARD_REQ] Got req ID=5, queue size=4
+UVM_INFO UVM_component/test.svh(35) @ 510000: uvm_test_top [test] end run_phase
+UVM_INFO /package/eda/mg/questa2021.4/questasim/verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 510000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO /package/eda/mg/questa2021.4/questasim/verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 510000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :  100
+UVM_WARNING :    0
+UVM_ERROR :   32
+UVM_FATAL :    0
+** Report counts by id
+[DRV]    21
+[MATRIX_DISPLAY]     2
+[MAT_A]    10
+[MAT_B]    10
+[MAT_C]    18
+[MAT_REAL_C]     2
+[NO_DPI_TSTNAME]     1
+[RNTST]     1
+[SCOREBOARD_MISMATCH]    32
+[SCOREBOARD_REQ]     8
+[SCOREBOARD_RSP]     2
+[SEQ]    21
+[TEST_DONE]     1
+[UVM/COMP/NAMECHECK]     1
+[UVM/RELNOTES]     1
+[test]     1
+
+** Note: $finish    : /package/eda/mg/questa2021.4/questasim/verilog_src/uvm-1.2/src/base/uvm_root.svh(517)
+   Time: 510 ns  Iteration: 68  Instance: /tb_systolic
+1
+Break in Task uvm_pkg/uvm_root::run_test at /package/eda/mg/questa2021.4/questasim/verilog_src/uvm-1.2/src/base/uvm_root.svh line 517
+End time: 06:29:20 on Nov 17,2025, Elapsed time: 0:35:10
+Errors: 0, Warnings: 0
